@@ -1,0 +1,16 @@
+{
+  "filters": {
+    "comments": true
+  },
+  "rules": {
+    "@textlint-rule/pattern": {
+      "patterns": [
+        {
+          "message": "Found straight quote",
+          "pattern": "/'/g",
+          "replace": "'"
+        }
+      ]
+    }
+  }
+}

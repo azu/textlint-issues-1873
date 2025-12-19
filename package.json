@@ -1,0 +1,22 @@
+{
+  "name": "textlint-issues-1873",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "azu <azuciao@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@textlint-rule/textlint-rule-pattern": "^2.0.0",
+    "textlint": "^15.5.0",
+    "textlint-filter-rule-comments": "^1.2.2",
+    "textlint-rule-no-todo": "^2.0.1",
+    "textlint-rule-preset-ja-technical-writing": "^12.0.2",
+    "textlint-rule-prh": "^6.1.0",
+    "textlint-rule-rousseau": "^1.4.8",
+    "textlint-rule-terminology": "^5.2.16"
+  }
+}
